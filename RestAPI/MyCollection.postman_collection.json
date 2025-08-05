@@ -1,0 +1,158 @@
+{
+	"info": {
+		"_postman_id": "3bcfea71-6cb6-452c-81e7-79e7ce4d41fe",
+		"name": "MyCollection",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "47067671",
+		"_collection_link": "https://manu0171-1095366.postman.co/workspace/Manu's-Workspace~f5e80093-dbbe-4466-8f02-bb7b46b41be2/collection/47067671-3bcfea71-6cb6-452c-81e7-79e7ce4d41fe?action=share&source=collection_link&creator=47067671"
+	},
+	"item": [
+		{
+			"name": "getting the USER Details",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{GET_var}}",
+					"host": [
+						"{{GET_var}}"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get the User Data for API",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8000/api/users",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"users"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "POSTing the new data to the MOCK JSON file",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "first_name",
+							"value": "Manu",
+							"type": "text"
+						},
+						{
+							"key": "last_name",
+							"value": "Manu",
+							"type": "text"
+						},
+						{
+							"key": "email",
+							"value": "manu@brave.com",
+							"type": "text"
+						},
+						{
+							"key": "job",
+							"value": "unemploied",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://localhost:8000/api/users/",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"users",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Delete request",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": []
+				},
+				"url": {
+					"raw": "http://localhost:8000/api/users/1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"users",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Patch request",
+			"request": {
+				"method": "PATCH",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "first_name",
+							"value": "gothilaa",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://localhost:8000/api/users/2",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"users",
+						"2"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "New Request",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}

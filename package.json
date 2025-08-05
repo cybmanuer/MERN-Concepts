@@ -1,0 +1,17 @@
+{
+  "name": "projects",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "node_learning.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "expres": "^0.0.5",
+    "url": "^0.11.4",
+    "vite": "^7.0.6"
+  }
+}

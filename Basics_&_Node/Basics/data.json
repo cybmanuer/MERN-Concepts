@@ -1,0 +1,22 @@
+{
+    "name" : "APT DEMONSTRATION",
+    "age" : "25",
+    "city" : "new york",
+    "hobbies" : ["reading", "traveling", "cooking"],
+    "is_student" : false,
+    "favorite_books" : [
+        {
+            "title" : "To Kill a Mock",
+            "author" : "inknown"
+        },
+        {
+            "title" : "The art of Exp",
+            "author" : "uknown"
+        },
+        {
+            "title" : "Who cries when u die",
+            "author" : "me"
+        }
+    ]
+
+}

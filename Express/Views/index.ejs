@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title><%= title  %></title>
+    <link rel="stylesheet" href="styles.css">
+
+
+
+  </head>
+  <body>
+    <!-- this is ejs code to acess the text data from the object from learning_express.js -->
+    <h2>    <%= text  %> </h2>
+    <h1 id="text">Hello</h1>
+    <center>
+    <button onclick="dark()" >Dark Mode</button>
+    <button onclick="light()" >Light Mode</button>
+    
+    <h2 id="helo"></h2>
+    <button button:active { color: red; } onclick="datas()" >Click Me</button>
+
+    </center>
+
+    <ul id="lst">
+      <li class="list">
+        <a href="https://www.google.com">Google</a>
+      </li>
+      <li class="list">Second</li>
+      <li class="list">Third</li>
+    </ul>
+    <div class="async"> 
+      <h2 id="callback"><br><em>CALLBACK IMPLEMENTATION</em></h2>
+      <h2 id="promisee"><br><em>PROMISE IMPLEMENTATION</em></h2>
+    </div>
+    <hr>
+    <!-- to print json data -->
+    <p id="jsonval"></p>      
+    
+    <!-- for api -->
+     <center>
+      <input type="text" id="name"/>
+      <button id="submit" onclick="api()">CLICK</button>
+      </center>
+      <img src="" id="img" style="display: none;">
+      <h1 id="err"></h1>
+
+  </body>
+
+    <script src="jsonjs.js "></script>
+    <script src="index.js"></script>
+</html>

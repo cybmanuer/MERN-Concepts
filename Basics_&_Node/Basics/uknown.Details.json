@@ -1,0 +1,56 @@
+[{
+  "_id": {
+    "$oid": "687c3a44e267b5d5ddeec4aa"
+  },
+  "name": "Manu",
+  "age": 18,
+  "isEducated": false
+},
+{
+  "_id": {
+    "$oid": "687c3a44e267b5d5ddeec4ab"
+  },
+  "name": "gothila",
+  "age": 25,
+  "isEducated": false
+},
+{
+  "_id": {
+    "$oid": "687c3a44e267b5d5ddeec4ac"
+  },
+  "name": "Uknown",
+  "age": null,
+  "isEducated": false
+},
+{
+  "_id": {
+    "$oid": "687c3ffce267b5d5ddeec4ad"
+  },
+  "names": [
+    "GUNA",
+    "GANA ",
+    "GNANA"
+  ],
+  "ages": [
+    12,
+    18,
+    1
+  ],
+  "isEducated": false
+},
+{
+  "_id": {
+    "$oid": "687c3ffce267b5d5ddeec4ae"
+  },
+  "details": [
+    {
+      "name": "Megha",
+      "age": "12"
+    },
+    {
+      "name": "anu",
+      "age": 25
+    }
+  ],
+  "isEducated": false
+}]

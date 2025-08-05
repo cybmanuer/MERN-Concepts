@@ -1,0 +1,54 @@
+h2{
+    color: orangered;
+    text-decoration: solid;
+}
+
+h1{
+    color: black;
+    font-weight: 800;
+    font-family: 'Courier New', Courier, monospace;
+
+}
+h1 span{
+    color: blue;
+}
+.con{
+    display: grid;
+    justify-content:space-around;
+    /* grid-column: 2fr; */
+    /* grid-template-columns: 50px 50px ; */
+    grid-template-rows: auto;
+    
+
+
+} 
+
+.card p {
+    display: inline-block;
+    color: black;
+    width: 200px;
+    text-align: start;
+    /* float:inline-start; */
+    padding: 20px;
+}  
+
+.card img{
+    float: left;
+    padding: 10px;
+    border-radius: 50%;
+    height: 180px;
+    width: 180px;   
+
+
+}
+
+.red{
+    background-color: red;
+    border-radius: 5%;
+}
+.blue{
+    background-color: aqua;
+    border-radius: 5%;
+    margin: 1px;
+
+}

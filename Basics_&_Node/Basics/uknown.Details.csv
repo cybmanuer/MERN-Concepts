@@ -1,0 +1,6 @@
+_id,name,age,isEducated,names[0],names[1],names[2],ages[0],ages[1],ages[2],details[0].name,details[1].name,details[0].age,details[1].age
+687c3a44e267b5d5ddeec4aa,Manu,18,false,,,,,,,,,,
+687c3a44e267b5d5ddeec4ab,gothila,25,false,,,,,,,,,,
+687c3a44e267b5d5ddeec4ac,Uknown,,false,,,,,,,,,,
+687c3ffce267b5d5ddeec4ad,,,false,GUNA,GANA ,GNANA,12,18,1,,,,
+687c3ffce267b5d5ddeec4ae,,,false,,,,,,,Megha,anu,12,25
